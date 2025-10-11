@@ -1,20 +1,20 @@
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    position: fixed;
-    background-color: #ddd;
-    margin-top: 12px;
-    z-index: 9999;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  background-color: #ddd;
+  margin-top: 12px;
+  z-index: 9999;
 }
 
 .logo-btn {
-    background-color: rgb(173, 187, 39);
-    color: rgb(19, 61, 105);
-    border: none;
+  background-color: rgb(173, 187, 39);
+  color: rgb(19, 61, 105);
+  border: none;
 }
 .toggle-btn {
-    border: none;
-    color: black;
+  border: none;
+  color: black;
 }
 
 .sidebar {
@@ -30,28 +30,27 @@
   z-index: 9999;
 }
 
-
 .dropdown-toggle {
-    border: none;
-    font-size: large;
+  border: none;
+  font-size: large;
 }
 
-.dropdown-item2, .dropdown-item{
-    text-decoration: none;
-    font-size: large;
+.dropdown-item2,
+.dropdown-item {
+  text-decoration: none;
+  font-size: large;
 }
 
-
-.dropdown-item:hover, .dropdown-toggle:hover {
-    text-decoration: underline;
-    color: red;
-    
+.dropdown-item:hover,
+.dropdown-toggle:hover {
+  text-decoration: underline;
+  color: red;
 }
 
 .google-reviews {
-  position: fixed;        /* Always visible while scrolling */
-  top: 50%;               /* Vertical center */
-  left: 0;                /* Stick to the left */
+  position: fixed; /* Always visible while scrolling */
+  top: 50%; /* Vertical center */
+  left: 0; /* Stick to the left */
   transform: translateY(-50%); /* Adjust perfectly to middle */
   z-index: 1000;
   margin-left: -115px;
@@ -60,43 +59,48 @@
 }
 
 .google-reviews img {
-  width: 250px;   /* Adjust as needed */
+  width: 250px; /* Adjust as needed */
   height: 50px;
-  transform: rotate(90deg); 
+  transform: rotate(90deg);
   background-color: #ddd;
   box-shadow: 0px 0px 20px 5px gray;
 }
 
 .logo-img img {
-    width: 50px;
+  width: 50px;
 }
 
 .logo-img1 img {
-    width: 100px;
+  width: 100px;
 }
 .logo-img1 {
-    display: flex;
-    justify-content: space-between;
-    height: 30px;
-    margin-bottom: 10px;
-    filter: grayscale(100%);
+  display: flex;
+  justify-content: space-between;
+  height: 30px;
+  margin-bottom: 10px;
+  filter: grayscale(100%);
 }
 .logo-img1:hover {
-    filter: grayscale(0%);
+  filter: grayscale(0%);
 }
 
-
-
-@media screen and (max-width: 768px)
-    {
-        .logo-btn span {
-            display: none
-        }
-        .explore-btn {
-            display: none;
-        }
-        .div3c {
-            display: none;
-        }
-        
+@media screen and (max-width: 768px) {
+  .logo-btn span {
+    display: none;
+  }
+  .explore-btn {
+    display: none;
+  }
+  .div3c {
+    display: none;
+  }
+  .logo-img1 img {
+    width: 50px;
+  }
+  .logo-img1{
+    margin-left: -40px;
+  }
+  .card_class{
+    width: auto;
+  }
 }
